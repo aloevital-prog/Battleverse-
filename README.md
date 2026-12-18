@@ -6,7 +6,7 @@ Alles steckt in einer einzigen Datei (`index.html`), es wird nichts nachgeladen.
 
 ## Spielen
 
-Spielbar über GitHub Pages: https://aloevital-prog.github.io/battleverse-/
+Spielbar über GitHub Pages: https://aloevital-prog.github.io/Battleverse-/
 
 Oder die Datei `index.html` herunterladen und mit einem aktuellen Browser (Edge, Chrome, Firefox) öffnen.
 
